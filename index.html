@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excellent Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Excellent Dashboard</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#charts">Charts</a></li>
+            <li><a href="#table">Data Table</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="overview">
+            <div class="metric-card">
+                <h2>Total Sales</h2>
+                <p id="total-sales">$0</p>
+            </div>
+            <div class="metric-card">
+                <h2>Active Users</h2>
+                <p id="active-users">0</p>
+            </div>
+            <div class="metric-card">
+                <h2>Growth Rate</h2>
+                <p id="growth-rate">0%</p>
+            </div>
+        </section>
+        <section id="charts">
+            <h2>Sales Trend</h2>
+            <canvas id="sales-chart" width="600" height="300"></canvas>
+        </section>
+        <section id="table">
+            <h2>Monthly Data</h2>
+            <table id="data-table">
+                <thead>
+                    <tr>
+                        <th>Month</th>
+                        <th>Sales ($)</th>
+                        <th>Users</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
